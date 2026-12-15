@@ -1,0 +1,11 @@
+batting_rank,player_id,player_name,team,role,innings,not_outs,dismissals,total_runs,balls_faced,batting_average,strike_rate,total_fours,total_sixes
+1,101,Virat Kohli,Royal Challengers Bengaluru,Batsman,58,18,40,2279,1667,56.98,136.71,99,108
+2,102,Rohit Sharma,Mumbai Indians,Batsman,56,16,40,1982,1435,49.55,138.12,77,92
+3,107,Suryakumar Yadav,Mumbai Indians,Batsman,56,12,44,1955,1465,44.43,133.45,94,80
+4,103,MS Dhoni,Chennai Super Kings,Wicketkeeper,62,32,30,1920,1390,64.0,138.13,88,78
+5,108,KL Rahul,Lucknow Super Giants,Wicketkeeper,54,16,38,1862,1383,49.0,134.63,59,80
+6,112,Jos Buttler,Rajasthan Royals,Wicketkeeper,49,15,34,1816,1338,53.41,135.72,39,85
+7,114,Rishabh Pant,Delhi Capitals,Wicketkeeper,56,13,43,1718,1238,39.95,138.77,81,62
+8,109,Ravindra Jadeja,Chennai Super Kings,All-Rounder,62,19,43,1648,1111,38.33,148.33,61,68
+9,117,Sanju Samson,Rajasthan Royals,Wicketkeeper,49,12,37,1590,1157,42.97,137.42,62,61
+10,106,Hardik Pandya,Mumbai Indians,All-Rounder,56,21,35,1460,984,41.71,148.37,44,42

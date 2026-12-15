@@ -1,0 +1,19 @@
+player_id,player_name,team,role,total_runs,batting_average,strike_rate,total_wickets,economy_rate,performance_tier
+101,Virat Kohli,Royal Challengers Bengaluru,Batsman,2279,56.98,136.71,0,,Elite Performer
+102,Rohit Sharma,Mumbai Indians,Batsman,1982,49.55,138.12,0,,Elite Performer
+107,Suryakumar Yadav,Mumbai Indians,Batsman,1955,44.43,133.45,0,,Elite Performer
+103,MS Dhoni,Chennai Super Kings,Wicketkeeper,1920,64.0,138.13,0,,Elite Performer
+108,KL Rahul,Lucknow Super Giants,Wicketkeeper,1862,49.0,134.63,0,,Elite Performer
+112,Jos Buttler,Rajasthan Royals,Wicketkeeper,1816,53.41,135.72,0,,Consistent Contributor
+114,Rishabh Pant,Delhi Capitals,Wicketkeeper,1718,39.95,138.77,0,,Consistent Contributor
+109,Ravindra Jadeja,Chennai Super Kings,All-Rounder,1648,38.33,148.33,52,8.69,Elite Performer
+117,Sanju Samson,Rajasthan Royals,Wicketkeeper,1590,42.97,137.42,0,,Consistent Contributor
+106,Hardik Pandya,Mumbai Indians,All-Rounder,1460,41.71,148.37,51,8.13,Elite Performer
+113,Shubman Gill,Gujarat Titans,Batsman,1367,29.72,135.88,0,,Developing
+116,Sunil Narine,Kolkata Knight Riders,All-Rounder,1160,28.29,152.03,51,7.65,Consistent Contributor
+111,Andre Russell,Kolkata Knight Riders,All-Rounder,904,25.83,148.68,42,8.32,Developing
+105,Rashid Khan,Gujarat Titans,Bowler,176,9.26,107.32,98,7.4,Elite Performer
+104,Jasprit Bumrah,Mumbai Indians,Bowler,169,12.07,105.63,83,7.26,Elite Performer
+118,Trent Boult,Rajasthan Royals,Bowler,164,12.62,120.59,66,8.32,Developing
+115,Mohammed Shami,Gujarat Titans,Bowler,151,8.88,106.34,75,8.18,Consistent Contributor
+110,Yuzvendra Chahal,Rajasthan Royals,Bowler,108,9.0,108.0,77,8.54,Consistent Contributor

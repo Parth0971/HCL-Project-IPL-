@@ -1,0 +1,8 @@
+test_id,test_name,expected,actual,status
+TC01,TC01_No_Duplicate_Primary_Keys,0 duplicate keys across all tables,"dup_player=0, dup_match=0, dup_perf=0, dup_grain=0",PASS
+TC02,TC02_No_Missing_Required_Fields,0 nulls in critical columns,"dim_players=0, dim_matches=0, fact=0",PASS
+TC03,TC03_Valid_Value_Ranges,0 domain or boundary violations,"neg_runs=0, neg_balls=0, bad_no=0, bad_wkts=0, zero_balls=0, bad_bnd=0",PASS
+TC04,TC04_Referential_Integrity,0 orphan foreign keys,"orphan_player_id=0, orphan_match_id=0",PASS
+TC05,TC05_Python_vs_SQL_Reconciliation,"Runs=22429, Wickets=595 (0.0% diff)","SQL Runs=22429, Wickets=595 (diff=0.00% / 0.00%)",PASS
+TC06,TC06_Not_Out_Batting_Average_Accuracy,5/5 sample players exact match against query_1.csv,5/5 matched (mismatches=[]),PASS
+TC07,TC07_Rank_Tie_Handling,Tied players share rank & next rank increments by +1,q2_tie_rank=[7] -> next=8; q3_2024_purple_tied=2,PASS

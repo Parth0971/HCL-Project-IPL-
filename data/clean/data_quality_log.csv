@@ -1,0 +1,9 @@
+issue,rule_applied,rows_affected,explanation
+Inconsistent casing/whitespace in dim_players.player_name,Strip whitespace and map to canonical player_name casing,6,Standardizes player names so grouping and filters never split the same player.
+Inconsistent casing/whitespace in dim_players.team,Strip whitespace and map to canonical franchise name,4,Standardizes franchise names across dimension records for accurate team slicing.
+Inconsistent casing/whitespace in dim_matches.venue,Strip whitespace and map to canonical stadium name,16,Prevents duplicate stadium buckets when aggregating venue scoring trends.
+Inconsistent casing/whitespace in dim_matches team1/team2/winner,"Strip whitespace and map team1, team2, and winner to canonical names",16,Ensures match participants and winners reconcile cleanly with dim_players.
+Exact duplicate rows in fact_player_performance,"Drop duplicate perf_id and (match_id, player_id, innings_no) keeping first",15,"Prevents double-counting runs, wickets, and innings across duplicated rows."
+Negative values in runs_scored or balls_faced,Convert negative runs_scored and balls_faced to absolute values,8,Repairs sign-entry errors while preserving actual innings magnitude.
+Missing or zero balls_faced when runs_scored > 0,"Impute balls_faced using max(1, round(runs_scored / 1.35))",10,Prevents division-by-zero errors in Strike Rate using a 135 SR baseline.
+Boundary runs exceeding runs_scored (fours*4 + sixes*6 > runs_scored),Verify boundary invariant and trim excess sixes/fours if violated,0,Guarantees boundary totals never exceed total runs scored in an innings.

@@ -1,0 +1,145 @@
+player_id,player_name,team,season,total_runs,prev_season_runs,run_diff,yoy_growth_pct,total_wickets
+111,Andre Russell,Kolkata Knight Riders,2018,127,,,,6
+111,Andre Russell,Kolkata Knight Riders,2019,64,127.0,-63.0,-49.61,6
+111,Andre Russell,Kolkata Knight Riders,2020,82,64.0,18.0,28.13,3
+111,Andre Russell,Kolkata Knight Riders,2021,126,82.0,44.0,53.66,2
+111,Andre Russell,Kolkata Knight Riders,2022,86,126.0,-40.0,-31.75,8
+111,Andre Russell,Kolkata Knight Riders,2023,110,86.0,24.0,27.91,3
+111,Andre Russell,Kolkata Knight Riders,2024,145,110.0,35.0,31.82,8
+111,Andre Russell,Kolkata Knight Riders,2025,164,145.0,19.0,13.1,6
+106,Hardik Pandya,Mumbai Indians,2018,130,,,,6
+106,Hardik Pandya,Mumbai Indians,2019,110,130.0,-20.0,-15.38,7
+106,Hardik Pandya,Mumbai Indians,2020,108,110.0,-2.0,-1.82,7
+106,Hardik Pandya,Mumbai Indians,2021,86,108.0,-22.0,-20.37,3
+106,Hardik Pandya,Mumbai Indians,2022,164,86.0,78.0,90.7,10
+106,Hardik Pandya,Mumbai Indians,2023,269,164.0,105.0,64.02,2
+106,Hardik Pandya,Mumbai Indians,2024,335,269.0,66.0,24.54,7
+106,Hardik Pandya,Mumbai Indians,2025,258,335.0,-77.0,-22.99,9
+104,Jasprit Bumrah,Mumbai Indians,2018,14,,,,8
+104,Jasprit Bumrah,Mumbai Indians,2019,11,14.0,-3.0,-21.43,7
+104,Jasprit Bumrah,Mumbai Indians,2020,14,11.0,3.0,27.27,5
+104,Jasprit Bumrah,Mumbai Indians,2021,10,14.0,-4.0,-28.57,9
+104,Jasprit Bumrah,Mumbai Indians,2022,36,10.0,26.0,260.0,12
+104,Jasprit Bumrah,Mumbai Indians,2023,10,36.0,-26.0,-72.22,14
+104,Jasprit Bumrah,Mumbai Indians,2024,37,10.0,27.0,270.0,15
+104,Jasprit Bumrah,Mumbai Indians,2025,37,37.0,0.0,0.0,13
+112,Jos Buttler,Rajasthan Royals,2018,252,,,,0
+112,Jos Buttler,Rajasthan Royals,2019,356,252.0,104.0,41.27,0
+112,Jos Buttler,Rajasthan Royals,2020,98,356.0,-258.0,-72.47,0
+112,Jos Buttler,Rajasthan Royals,2021,191,98.0,93.0,94.9,0
+112,Jos Buttler,Rajasthan Royals,2022,240,191.0,49.0,25.65,0
+112,Jos Buttler,Rajasthan Royals,2023,233,240.0,-7.0,-2.92,0
+112,Jos Buttler,Rajasthan Royals,2024,152,233.0,-81.0,-34.76,0
+112,Jos Buttler,Rajasthan Royals,2025,294,152.0,142.0,93.42,0
+108,KL Rahul,Lucknow Super Giants,2018,159,,,,0
+108,KL Rahul,Lucknow Super Giants,2019,90,159.0,-69.0,-43.4,0
+108,KL Rahul,Lucknow Super Giants,2020,179,90.0,89.0,98.89,0
+108,KL Rahul,Lucknow Super Giants,2021,84,179.0,-95.0,-53.07,0
+108,KL Rahul,Lucknow Super Giants,2022,212,84.0,128.0,152.38,0
+108,KL Rahul,Lucknow Super Giants,2023,472,212.0,260.0,122.64,0
+108,KL Rahul,Lucknow Super Giants,2024,353,472.0,-119.0,-25.21,0
+108,KL Rahul,Lucknow Super Giants,2025,313,353.0,-40.0,-11.33,0
+103,MS Dhoni,Chennai Super Kings,2018,374,,,,0
+103,MS Dhoni,Chennai Super Kings,2019,493,374.0,119.0,31.82,0
+103,MS Dhoni,Chennai Super Kings,2020,325,493.0,-168.0,-34.08,0
+103,MS Dhoni,Chennai Super Kings,2021,114,325.0,-211.0,-64.92,0
+103,MS Dhoni,Chennai Super Kings,2022,158,114.0,44.0,38.6,0
+103,MS Dhoni,Chennai Super Kings,2023,195,158.0,37.0,23.42,0
+103,MS Dhoni,Chennai Super Kings,2024,176,195.0,-19.0,-9.74,0
+103,MS Dhoni,Chennai Super Kings,2025,85,176.0,-91.0,-51.7,0
+115,Mohammed Shami,Gujarat Titans,2018,24,,,,14
+115,Mohammed Shami,Gujarat Titans,2019,8,24.0,-16.0,-66.67,7
+115,Mohammed Shami,Gujarat Titans,2020,25,8.0,17.0,212.5,10
+115,Mohammed Shami,Gujarat Titans,2021,23,25.0,-2.0,-8.0,6
+115,Mohammed Shami,Gujarat Titans,2022,31,23.0,8.0,34.78,12
+115,Mohammed Shami,Gujarat Titans,2023,16,31.0,-15.0,-48.39,6
+115,Mohammed Shami,Gujarat Titans,2024,0,16.0,-16.0,-100.0,3
+115,Mohammed Shami,Gujarat Titans,2025,24,0.0,24.0,,17
+105,Rashid Khan,Gujarat Titans,2018,27,,,,8
+105,Rashid Khan,Gujarat Titans,2019,6,27.0,-21.0,-77.78,9
+105,Rashid Khan,Gujarat Titans,2020,15,6.0,9.0,150.0,15
+105,Rashid Khan,Gujarat Titans,2021,21,15.0,6.0,40.0,9
+105,Rashid Khan,Gujarat Titans,2022,18,21.0,-3.0,-14.29,20
+105,Rashid Khan,Gujarat Titans,2023,14,18.0,-4.0,-22.22,7
+105,Rashid Khan,Gujarat Titans,2024,17,14.0,3.0,21.43,15
+105,Rashid Khan,Gujarat Titans,2025,58,17.0,41.0,241.18,15
+109,Ravindra Jadeja,Chennai Super Kings,2018,189,,,,7
+109,Ravindra Jadeja,Chennai Super Kings,2019,399,189.0,210.0,111.11,8
+109,Ravindra Jadeja,Chennai Super Kings,2020,352,399.0,-47.0,-11.78,8
+109,Ravindra Jadeja,Chennai Super Kings,2021,204,352.0,-148.0,-42.05,4
+109,Ravindra Jadeja,Chennai Super Kings,2022,171,204.0,-33.0,-16.18,5
+109,Ravindra Jadeja,Chennai Super Kings,2023,186,171.0,15.0,8.77,9
+109,Ravindra Jadeja,Chennai Super Kings,2024,112,186.0,-74.0,-39.78,8
+109,Ravindra Jadeja,Chennai Super Kings,2025,35,112.0,-77.0,-68.75,3
+114,Rishabh Pant,Delhi Capitals,2018,228,,,,0
+114,Rishabh Pant,Delhi Capitals,2019,123,228.0,-105.0,-46.05,0
+114,Rishabh Pant,Delhi Capitals,2020,228,123.0,105.0,85.37,0
+114,Rishabh Pant,Delhi Capitals,2021,143,228.0,-85.0,-37.28,0
+114,Rishabh Pant,Delhi Capitals,2022,223,143.0,80.0,55.94,0
+114,Rishabh Pant,Delhi Capitals,2023,105,223.0,-118.0,-52.91,0
+114,Rishabh Pant,Delhi Capitals,2024,341,105.0,236.0,224.76,0
+114,Rishabh Pant,Delhi Capitals,2025,327,341.0,-14.0,-4.11,0
+102,Rohit Sharma,Mumbai Indians,2018,171,,,,0
+102,Rohit Sharma,Mumbai Indians,2019,104,171.0,-67.0,-39.18,0
+102,Rohit Sharma,Mumbai Indians,2020,73,104.0,-31.0,-29.81,0
+102,Rohit Sharma,Mumbai Indians,2021,242,73.0,169.0,231.51,0
+102,Rohit Sharma,Mumbai Indians,2022,362,242.0,120.0,49.59,0
+102,Rohit Sharma,Mumbai Indians,2023,357,362.0,-5.0,-1.38,0
+102,Rohit Sharma,Mumbai Indians,2024,280,357.0,-77.0,-21.57,0
+102,Rohit Sharma,Mumbai Indians,2025,393,280.0,113.0,40.36,0
+117,Sanju Samson,Rajasthan Royals,2018,274,,,,0
+117,Sanju Samson,Rajasthan Royals,2019,280,274.0,6.0,2.19,0
+117,Sanju Samson,Rajasthan Royals,2020,122,280.0,-158.0,-56.43,0
+117,Sanju Samson,Rajasthan Royals,2021,224,122.0,102.0,83.61,0
+117,Sanju Samson,Rajasthan Royals,2022,84,224.0,-140.0,-62.5,0
+117,Sanju Samson,Rajasthan Royals,2023,59,84.0,-25.0,-29.76,0
+117,Sanju Samson,Rajasthan Royals,2024,326,59.0,267.0,452.54,0
+117,Sanju Samson,Rajasthan Royals,2025,221,326.0,-105.0,-32.21,0
+113,Shubman Gill,Gujarat Titans,2018,231,,,,0
+113,Shubman Gill,Gujarat Titans,2019,112,231.0,-119.0,-51.52,0
+113,Shubman Gill,Gujarat Titans,2020,137,112.0,25.0,22.32,0
+113,Shubman Gill,Gujarat Titans,2021,226,137.0,89.0,64.96,0
+113,Shubman Gill,Gujarat Titans,2022,283,226.0,57.0,25.22,0
+113,Shubman Gill,Gujarat Titans,2023,155,283.0,-128.0,-45.23,0
+113,Shubman Gill,Gujarat Titans,2024,90,155.0,-65.0,-41.94,0
+113,Shubman Gill,Gujarat Titans,2025,133,90.0,43.0,47.78,0
+116,Sunil Narine,Kolkata Knight Riders,2018,74,,,,3
+116,Sunil Narine,Kolkata Knight Riders,2019,73,74.0,-1.0,-1.35,8
+116,Sunil Narine,Kolkata Knight Riders,2020,87,73.0,14.0,19.18,4
+116,Sunil Narine,Kolkata Knight Riders,2021,218,87.0,131.0,150.57,4
+116,Sunil Narine,Kolkata Knight Riders,2022,67,218.0,-151.0,-69.27,7
+116,Sunil Narine,Kolkata Knight Riders,2023,127,67.0,60.0,89.55,7
+116,Sunil Narine,Kolkata Knight Riders,2024,343,127.0,216.0,170.08,10
+116,Sunil Narine,Kolkata Knight Riders,2025,171,343.0,-172.0,-50.15,8
+107,Suryakumar Yadav,Mumbai Indians,2018,195,,,,0
+107,Suryakumar Yadav,Mumbai Indians,2019,247,195.0,52.0,26.67,0
+107,Suryakumar Yadav,Mumbai Indians,2020,193,247.0,-54.0,-21.86,0
+107,Suryakumar Yadav,Mumbai Indians,2021,233,193.0,40.0,20.73,0
+107,Suryakumar Yadav,Mumbai Indians,2022,231,233.0,-2.0,-0.86,0
+107,Suryakumar Yadav,Mumbai Indians,2023,206,231.0,-25.0,-10.82,0
+107,Suryakumar Yadav,Mumbai Indians,2024,255,206.0,49.0,23.79,0
+107,Suryakumar Yadav,Mumbai Indians,2025,395,255.0,140.0,54.9,0
+118,Trent Boult,Rajasthan Royals,2018,36,,,,7
+118,Trent Boult,Rajasthan Royals,2019,21,36.0,-15.0,-41.67,9
+118,Trent Boult,Rajasthan Royals,2020,4,21.0,-17.0,-80.95,8
+118,Trent Boult,Rajasthan Royals,2021,34,4.0,30.0,750.0,9
+118,Trent Boult,Rajasthan Royals,2022,26,34.0,-8.0,-23.53,7
+118,Trent Boult,Rajasthan Royals,2023,0,26.0,-26.0,-100.0,4
+118,Trent Boult,Rajasthan Royals,2024,24,0.0,24.0,,12
+118,Trent Boult,Rajasthan Royals,2025,19,24.0,-5.0,-20.83,10
+101,Virat Kohli,Royal Challengers Bengaluru,2018,433,,,,0
+101,Virat Kohli,Royal Challengers Bengaluru,2019,373,433.0,-60.0,-13.86,0
+101,Virat Kohli,Royal Challengers Bengaluru,2020,214,373.0,-159.0,-42.63,0
+101,Virat Kohli,Royal Challengers Bengaluru,2021,259,214.0,45.0,21.03,0
+101,Virat Kohli,Royal Challengers Bengaluru,2022,496,259.0,237.0,91.51,0
+101,Virat Kohli,Royal Challengers Bengaluru,2023,233,496.0,-263.0,-53.02,0
+101,Virat Kohli,Royal Challengers Bengaluru,2024,258,233.0,25.0,10.73,0
+101,Virat Kohli,Royal Challengers Bengaluru,2025,13,258.0,-245.0,-94.96,0
+110,Yuzvendra Chahal,Rajasthan Royals,2018,11,,,,12
+110,Yuzvendra Chahal,Rajasthan Royals,2019,7,11.0,-4.0,-36.36,15
+110,Yuzvendra Chahal,Rajasthan Royals,2020,27,7.0,20.0,285.71,6
+110,Yuzvendra Chahal,Rajasthan Royals,2021,23,27.0,-4.0,-14.81,8
+110,Yuzvendra Chahal,Rajasthan Royals,2022,1,23.0,-22.0,-95.65,12
+110,Yuzvendra Chahal,Rajasthan Royals,2023,2,1.0,1.0,100.0,3
+110,Yuzvendra Chahal,Rajasthan Royals,2024,12,2.0,10.0,500.0,8
+110,Yuzvendra Chahal,Rajasthan Royals,2025,25,12.0,13.0,108.33,13

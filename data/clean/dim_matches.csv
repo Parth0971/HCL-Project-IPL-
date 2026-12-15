@@ -1,0 +1,221 @@
+match_id,season,match_date,venue,city,team1,team2,winner
+2018001,2018,2018-03-22,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2018002,2018,2018-03-24,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants
+2018003,2018,2018-03-26,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans
+2018004,2018,2018-03-29,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+2018005,2018,2018-03-31,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+2018006,2018,2018-04-01,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings
+2018007,2018,2018-04-04,Wankhede Stadium,Mumbai,Mumbai Indians,Gujarat Titans,Tie
+2018008,2018,2018-04-06,Arun Jaitley Stadium,Delhi,Delhi Capitals,Rajasthan Royals,Delhi Capitals
+2018009,2018,2018-04-08,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Chennai Super Kings,Gujarat Titans
+2018010,2018,2018-04-09,Eden Gardens,Kolkata,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders
+2018011,2018,2018-04-12,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals
+2018012,2018,2018-04-13,Wankhede Stadium,Mumbai,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+2018013,2018,2018-04-15,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru
+2018014,2018,2018-04-18,Arun Jaitley Stadium,Delhi,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2018015,2018,2018-04-20,Arun Jaitley Stadium,Delhi,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals
+2018016,2018,2018-04-21,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants
+2018017,2018,2018-04-23,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru
+2018018,2018,2018-04-26,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans
+2018019,2018,2018-04-27,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Chennai Super Kings,Gujarat Titans
+2018020,2018,2018-04-30,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Lucknow Super Giants,Lucknow Super Giants
+2018021,2018,2018-05-02,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals
+2018022,2018,2018-05-04,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Royal Challengers Bengaluru,Lucknow Super Giants
+2018023,2018,2018-05-06,Arun Jaitley Stadium,Delhi,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals
+2018024,2018,2018-05-07,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans
+2018025,2018,2018-05-10,Arun Jaitley Stadium,Delhi,Delhi Capitals,Chennai Super Kings,Delhi Capitals
+2018026,2018,2018-05-11,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+2018027,2018,2018-05-14,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Mumbai Indians
+2018028,2018,2018-05-16,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants
+2019001,2019,2019-03-22,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Mumbai Indians,Mumbai Indians
+2019002,2019,2019-03-25,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru
+2019003,2019,2019-03-26,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals
+2019004,2019,2019-03-29,Eden Gardens,Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders
+2019005,2019,2019-03-30,Eden Gardens,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+2019006,2019,2019-04-02,Eden Gardens,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+2019007,2019,2019-04-04,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders
+2019008,2019,2019-04-05,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Rajasthan Royals,Rajasthan Royals
+2019009,2019,2019-04-07,Wankhede Stadium,Mumbai,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2019010,2019,2019-04-10,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Gujarat Titans,Chennai Super Kings
+2019011,2019,2019-04-12,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+2019012,2019,2019-04-13,Eden Gardens,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+2019013,2019,2019-04-15,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Mumbai Indians,Rajasthan Royals
+2019014,2019,2019-04-18,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Delhi Capitals,Delhi Capitals
+2019015,2019,2019-04-20,Arun Jaitley Stadium,Delhi,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals
+2019016,2019,2019-04-22,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals
+2019017,2019,2019-04-23,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings
+2019018,2019,2019-04-25,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2019019,2019,2019-04-28,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants
+2019020,2019,2019-04-29,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2019021,2019,2019-05-01,Arun Jaitley Stadium,Delhi,Delhi Capitals,Rajasthan Royals,Rajasthan Royals
+2019022,2019,2019-05-03,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru
+2019023,2019,2019-05-05,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Gujarat Titans,Gujarat Titans
+2019024,2019,2019-05-07,Arun Jaitley Stadium,Delhi,Delhi Capitals,Mumbai Indians,Mumbai Indians
+2019025,2019,2019-05-10,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Gujarat Titans,Chennai Super Kings
+2019026,2019,2019-05-12,Wankhede Stadium,Mumbai,Mumbai Indians,Chennai Super Kings,Mumbai Indians
+2019027,2019,2019-05-13,Arun Jaitley Stadium,Delhi,Delhi Capitals,Lucknow Super Giants,Delhi Capitals
+2019028,2019,2019-05-16,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings
+2020001,2020,2020-03-23,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Delhi Capitals,Rajasthan Royals
+2020002,2020,2020-03-24,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Mumbai Indians
+2020003,2020,2020-03-27,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+2020004,2020,2020-03-28,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings
+2020005,2020,2020-03-31,Arun Jaitley Stadium,Delhi,Delhi Capitals,Gujarat Titans,Gujarat Titans
+2020006,2020,2020-04-02,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Chennai Super Kings,Chennai Super Kings
+2020007,2020,2020-04-03,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants
+2020008,2020,2020-04-06,Arun Jaitley Stadium,Delhi,Delhi Capitals,Gujarat Titans,Tie
+2020009,2020,2020-04-08,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru
+2020010,2020,2020-04-09,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders
+2020011,2020,2020-04-11,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Mumbai Indians
+2020012,2020,2020-04-14,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants
+2020013,2020,2020-04-16,Arun Jaitley Stadium,Delhi,Delhi Capitals,Chennai Super Kings,Chennai Super Kings
+2020014,2020,2020-04-17,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Delhi Capitals,Chennai Super Kings
+2020015,2020,2020-04-20,Wankhede Stadium,Mumbai,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2020016,2020,2020-04-22,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+2020017,2020,2020-04-23,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals
+2020018,2020,2020-04-26,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings
+2020019,2020,2020-04-28,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Delhi Capitals,Delhi Capitals
+2020020,2020,2020-04-30,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants
+2020021,2020,2020-05-01,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals
+2020022,2020,2020-05-04,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Delhi Capitals,Chennai Super Kings
+2020023,2020,2020-05-06,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants
+2020024,2020,2020-05-07,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings
+2020025,2020,2020-05-10,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Gujarat Titans,Gujarat Titans
+2020026,2020,2020-05-12,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Delhi Capitals,Delhi Capitals
+2020027,2020,2020-05-14,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals
+2021001,2021,2021-03-22,Eden Gardens,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals
+2021002,2021,2021-03-24,Arun Jaitley Stadium,Delhi,Delhi Capitals,Mumbai Indians,Delhi Capitals
+2021003,2021,2021-03-26,Eden Gardens,Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders
+2021004,2021,2021-03-28,Arun Jaitley Stadium,Delhi,Delhi Capitals,Gujarat Titans,Delhi Capitals
+2021005,2021,2021-03-30,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans
+2021006,2021,2021-04-02,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2021007,2021,2021-04-03,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Gujarat Titans,Gujarat Titans
+2021008,2021,2021-04-05,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Gujarat Titans,Rajasthan Royals
+2021009,2021,2021-04-07,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants
+2021010,2021,2021-04-09,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals
+2021011,2021,2021-04-11,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Delhi Capitals,Chennai Super Kings
+2021012,2021,2021-04-13,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Delhi Capitals,Delhi Capitals
+2021013,2021,2021-04-15,Eden Gardens,Kolkata,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+2021014,2021,2021-04-17,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders
+2021015,2021,2021-04-20,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants
+2021016,2021,2021-04-22,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants
+2021017,2021,2021-04-23,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants
+2021018,2021,2021-04-26,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Gujarat Titans,Gujarat Titans
+2021019,2021,2021-04-27,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Chennai Super Kings,Lucknow Super Giants
+2021020,2021,2021-04-29,Eden Gardens,Kolkata,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders
+2021021,2021,2021-05-01,Eden Gardens,Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders
+2021022,2021,2021-05-03,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Mumbai Indians,Mumbai Indians
+2021023,2021,2021-05-05,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2021024,2021,2021-05-08,Eden Gardens,Kolkata,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders
+2021025,2021,2021-05-09,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings
+2021026,2021,2021-05-11,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders
+2021027,2021,2021-05-14,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru
+2022001,2022,2022-03-23,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals
+2022002,2022,2022-03-25,Arun Jaitley Stadium,Delhi,Delhi Capitals,Gujarat Titans,Gujarat Titans
+2022003,2022,2022-03-27,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans
+2022004,2022,2022-03-29,Wankhede Stadium,Mumbai,Mumbai Indians,Gujarat Titans,Gujarat Titans
+2022005,2022,2022-03-31,Eden Gardens,Kolkata,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans
+2022006,2022,2022-04-02,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals
+2022007,2022,2022-04-03,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans
+2022008,2022,2022-04-06,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Royal Challengers Bengaluru,Lucknow Super Giants
+2022009,2022,2022-04-08,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders
+2022010,2022,2022-04-09,Wankhede Stadium,Mumbai,Mumbai Indians,Delhi Capitals,Mumbai Indians
+2022011,2022,2022-04-12,Wankhede Stadium,Mumbai,Mumbai Indians,Gujarat Titans,Mumbai Indians
+2022012,2022,2022-04-14,Wankhede Stadium,Mumbai,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians
+2022013,2022,2022-04-16,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2022014,2022,2022-04-17,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals
+2022015,2022,2022-04-19,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Lucknow Super Giants,Lucknow Super Giants
+2022016,2022,2022-04-22,Wankhede Stadium,Mumbai,Mumbai Indians,Chennai Super Kings,Mumbai Indians
+2022017,2022,2022-04-24,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2022018,2022,2022-04-26,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Rajasthan Royals,Gujarat Titans
+2022019,2022,2022-04-28,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru
+2022020,2022,2022-04-30,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Delhi Capitals,Delhi Capitals
+2022021,2022,2022-05-01,Arun Jaitley Stadium,Delhi,Delhi Capitals,Mumbai Indians,Mumbai Indians
+2022022,2022,2022-05-03,Arun Jaitley Stadium,Delhi,Delhi Capitals,Lucknow Super Giants,Delhi Capitals
+2022023,2022,2022-05-05,Eden Gardens,Kolkata,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans
+2022024,2022,2022-05-07,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Delhi Capitals,Gujarat Titans
+2022025,2022,2022-05-09,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru
+2022026,2022,2022-05-12,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Rajasthan Royals,Gujarat Titans
+2022027,2022,2022-05-13,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants
+2022028,2022,2022-05-16,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings
+2023001,2023,2023-03-23,Arun Jaitley Stadium,Delhi,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants
+2023002,2023,2023-03-24,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings
+2023003,2023,2023-03-27,Wankhede Stadium,Mumbai,Mumbai Indians,Gujarat Titans,Mumbai Indians
+2023004,2023,2023-03-28,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Mumbai Indians,Mumbai Indians
+2023005,2023,2023-03-30,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders
+2023006,2023,2023-04-01,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants
+2023007,2023,2023-04-03,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings
+2023008,2023,2023-04-06,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians
+2023009,2023,2023-04-08,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2023010,2023,2023-04-09,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings
+2023011,2023,2023-04-12,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Mumbai Indians,Rajasthan Royals
+2023012,2023,2023-04-13,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Mumbai Indians,Gujarat Titans
+2023013,2023,2023-04-16,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders
+2023014,2023,2023-04-17,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Lucknow Super Giants,Lucknow Super Giants
+2023015,2023,2023-04-19,Eden Gardens,Kolkata,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+2023016,2023,2023-04-21,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders
+2023017,2023,2023-04-24,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+2023018,2023,2023-04-26,Arun Jaitley Stadium,Delhi,Delhi Capitals,Chennai Super Kings,Delhi Capitals
+2023019,2023,2023-04-27,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals
+2023020,2023,2023-04-30,Eden Gardens,Kolkata,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans
+2023021,2023,2023-05-01,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings
+2023022,2023,2023-05-04,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Mumbai Indians,Mumbai Indians
+2023023,2023,2023-05-05,Arun Jaitley Stadium,Delhi,Delhi Capitals,Gujarat Titans,Delhi Capitals
+2023024,2023,2023-05-07,Arun Jaitley Stadium,Delhi,Delhi Capitals,Chennai Super Kings,Delhi Capitals
+2023025,2023,2023-05-09,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals
+2023026,2023,2023-05-12,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Lucknow Super Giants,Lucknow Super Giants
+2023027,2023,2023-05-14,Arun Jaitley Stadium,Delhi,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2024001,2024,2024-03-22,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Mumbai Indians,Mumbai Indians
+2024002,2024,2024-03-24,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders
+2024003,2024,2024-03-26,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+2024004,2024,2024-03-28,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+2024005,2024,2024-03-31,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Lucknow Super Giants,Gujarat Titans
+2024006,2024,2024-04-02,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants
+2024007,2024,2024-04-04,Eden Gardens,Kolkata,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans
+2024008,2024,2024-04-05,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Delhi Capitals,Delhi Capitals
+2024009,2024,2024-04-08,Arun Jaitley Stadium,Delhi,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2024010,2024,2024-04-10,Eden Gardens,Kolkata,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants
+2024011,2024,2024-04-12,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2024012,2024,2024-04-13,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Royal Challengers Bengaluru,Lucknow Super Giants
+2024013,2024,2024-04-16,Eden Gardens,Kolkata,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals
+2024014,2024,2024-04-18,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,No Result
+2024015,2024,2024-04-20,Arun Jaitley Stadium,Delhi,Delhi Capitals,Chennai Super Kings,Delhi Capitals
+2024016,2024,2024-04-21,Arun Jaitley Stadium,Delhi,Delhi Capitals,Mumbai Indians,Mumbai Indians
+2024017,2024,2024-04-23,Eden Gardens,Kolkata,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders
+2024018,2024,2024-04-25,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2024019,2024,2024-04-28,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Mumbai Indians,Rajasthan Royals
+2024020,2024,2024-04-29,Eden Gardens,Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+2024021,2024,2024-05-01,Arun Jaitley Stadium,Delhi,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals
+2024022,2024,2024-05-03,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+2024023,2024,2024-05-05,M. Chinnaswamy Stadium,Bengaluru,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians
+2024024,2024,2024-05-08,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Royal Challengers Bengaluru,Lucknow Super Giants
+2024025,2024,2024-05-10,Wankhede Stadium,Mumbai,Mumbai Indians,Rajasthan Royals,Rajasthan Royals
+2024026,2024,2024-05-11,Eden Gardens,Kolkata,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans
+2024027,2024,2024-05-13,Wankhede Stadium,Mumbai,Mumbai Indians,Gujarat Titans,Gujarat Titans
+2024028,2024,2024-05-16,Wankhede Stadium,Mumbai,Mumbai Indians,Delhi Capitals,Delhi Capitals
+2025001,2025,2025-03-22,Wankhede Stadium,Mumbai,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+2025002,2025,2025-03-24,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Mumbai Indians,Mumbai Indians
+2025003,2025,2025-03-27,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants
+2025004,2025,2025-03-29,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+2025005,2025,2025-03-31,Eden Gardens,Kolkata,Kolkata Knight Riders,Delhi Capitals,Tie
+2025006,2025,2025-04-01,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Rajasthan Royals,Gujarat Titans
+2025007,2025,2025-04-04,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans
+2025008,2025,2025-04-06,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Tie
+2025009,2025,2025-04-08,Wankhede Stadium,Mumbai,Mumbai Indians,Gujarat Titans,Mumbai Indians
+2025010,2025,2025-04-10,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans
+2025011,2025,2025-04-12,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants
+2025012,2025,2025-04-14,Wankhede Stadium,Mumbai,Mumbai Indians,Gujarat Titans,No Result
+2025013,2025,2025-04-15,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Tie
+2025014,2025,2025-04-17,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans
+2025015,2025,2025-04-20,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals
+2025016,2025,2025-04-21,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Rajasthan Royals,Gujarat Titans
+2025017,2025,2025-04-24,Eden Gardens,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders
+2025018,2025,2025-04-26,Arun Jaitley Stadium,Delhi,Delhi Capitals,Rajasthan Royals,Rajasthan Royals
+2025019,2025,2025-04-28,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Delhi Capitals,Delhi Capitals
+2025020,2025,2025-04-29,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants
+2025021,2025,2025-05-02,Arun Jaitley Stadium,Delhi,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders
+2025022,2025,2025-05-03,Narendra Modi Stadium,Ahmedabad,Gujarat Titans,Delhi Capitals,Delhi Capitals
+2025023,2025,2025-05-05,Wankhede Stadium,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+2025024,2025,2025-05-08,Eden Gardens,Kolkata,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans
+2025025,2025,2025-05-10,Sawai Mansingh Stadium,Jaipur,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings
+2025026,2025,2025-05-12,Ekana Cricket Stadium,Lucknow,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants
+2025027,2025,2025-05-14,Wankhede Stadium,Mumbai,Mumbai Indians,Lucknow Super Giants,Mumbai Indians

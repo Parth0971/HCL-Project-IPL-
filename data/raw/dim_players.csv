@@ -1,0 +1,19 @@
+player_id,player_name,team,role,batting_style,bowling_style,nationality
+101, virat kohli ,  royal challengers bengaluru ,Batsman,Right-Hand Bat,Right-Arm Medium,India
+102,ROHIT SHARMA  ,MUMBAI INDIANS,Batsman,Right-Hand Bat,Right-Arm Offbreak,India
+103,  ms dhoni,Chennai Super Kings,Wicketkeeper,Right-Hand Bat,None,India
+104,jasprit bumrah ,Mumbai Indians,Bowler,Right-Hand Bat,Right-Arm Fast,India
+105,  RASHID KHAN ,Gujarat Titans,Bowler,Right-Hand Bat,Right-Arm Legbreak,Afghanistan
+106,Hardik Pandya,Mumbai Indians,All-Rounder,Right-Hand Bat,Right-Arm Fast-Medium,India
+107,Suryakumar Yadav,Mumbai Indians,Batsman,Right-Hand Bat,None,India
+108, kl rahul  ,Lucknow Super Giants,Wicketkeeper,Right-Hand Bat,None,India
+109,Ravindra Jadeja,chennai super kings  ,All-Rounder,Left-Hand Bat,Left-Arm Orthodox,India
+110,Yuzvendra Chahal,Rajasthan Royals,Bowler,Right-Hand Bat,Right-Arm Legbreak,India
+111,Andre Russell,Kolkata Knight Riders,All-Rounder,Right-Hand Bat,Right-Arm Fast,West Indies
+112,Jos Buttler,Rajasthan Royals,Wicketkeeper,Right-Hand Bat,None,England
+113,Shubman Gill,  GUJARAT TITANS,Batsman,Right-Hand Bat,None,India
+114,Rishabh Pant,Delhi Capitals,Wicketkeeper,Left-Hand Bat,None,India
+115,Mohammed Shami,Gujarat Titans,Bowler,Right-Hand Bat,Right-Arm Fast,India
+116,Sunil Narine,Kolkata Knight Riders,All-Rounder,Left-Hand Bat,Right-Arm Offbreak,West Indies
+117,Sanju Samson,Rajasthan Royals,Wicketkeeper,Right-Hand Bat,None,India
+118,Trent Boult,Rajasthan Royals,Bowler,Right-Hand Bat,Left-Arm Fast,New Zealand

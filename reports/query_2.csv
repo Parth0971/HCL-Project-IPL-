@@ -1,0 +1,10 @@
+bowling_rank,player_id,player_name,team,bowling_style,total_wickets,overs_bowled,runs_conceded,total_maidens,economy_rate,bowling_strike_rate
+1,105,Rashid Khan,Gujarat Titans,Right-Arm Legbreak,98,212.2,1572,4,7.4,13.0
+2,104,Jasprit Bumrah,Mumbai Indians,Right-Arm Fast,83,211.1,1533,2,7.26,15.27
+3,110,Yuzvendra Chahal,Rajasthan Royals,Right-Arm Legbreak,77,190.5,1629,0,8.54,14.87
+4,115,Mohammed Shami,Gujarat Titans,Right-Arm Fast,75,207.5,1700,0,8.18,16.63
+5,118,Trent Boult,Rajasthan Royals,Left-Arm Fast,66,188.3,1568,0,8.32,17.14
+6,109,Ravindra Jadeja,Chennai Super Kings,Left-Arm Orthodox,52,164.5,1432,0,8.69,19.02
+7,116,Sunil Narine,Kolkata Knight Riders,Right-Arm Offbreak,51,143.3,1098,0,7.65,16.88
+7,106,Hardik Pandya,Mumbai Indians,Right-Arm Fast-Medium,51,157.3,1280,1,8.13,18.53
+8,111,Andre Russell,Kolkata Knight Riders,Right-Arm Fast,42,133.2,1110,0,8.32,19.05
